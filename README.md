@@ -40,7 +40,7 @@ This project explores:
 | ![iris_pairwise_feature_comparison](images/iris_pairwise_feature_comparison.png) | Pairwise relationships among all numerical features |
 | ![iris_corr_heatmap](images/iris_corr_heatmap.png) | Correlation matrix showing feature relationships |
 | ![iris_strongest_separation](images/iris_strongest_separation.png) | Petal Dimensions: Strongest Feature in Separation of Species |
-| ![iris_features_variance](images/iris_features_variance.png) | Comparison of sepal and petal measurements by species |
+| ![iris_features_variance](images/iris_features_variance.png) | Variance different of Iris Features |
 
 ---
 
